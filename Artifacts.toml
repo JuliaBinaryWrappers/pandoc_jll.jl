@@ -1,42 +1,141 @@
 [[pandoc]]
 arch = "aarch64"
-git-tree-sha1 = "e4ba6553af0a811c7938f8b0a276552fd7fb22c4"
+git-tree-sha1 = "1d6e69c9734102b371266ecc74ec1b8b88b1d7b1"
 os = "macos"
 
     [[pandoc.download]]
-    sha256 = "9dfd3d0492943504697c767eee14e23f1619b3422c8c8bc3ae93eecddf2acf2c"
-    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.14.0+0/pandoc.v3.14.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "6a2be45fa4e651b215cd67ad7fc9ca4ae5b39241413ee77b0c10fd138acba208"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.aarch64-apple-darwin.tar.gz"
 [[pandoc]]
 arch = "aarch64"
-git-tree-sha1 = "5e318d623075e428d8f5671889ba36388e767ef4"
+git-tree-sha1 = "5512feb76e40c15c8d0e5edebfc2b677dd0237e0"
 libc = "glibc"
 os = "linux"
 
     [[pandoc.download]]
-    sha256 = "2e80bc13781dcff6c549444d7aeb5d22f5d3dcec001c65179e907a2694858000"
-    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.14.0+0/pandoc.v3.14.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "06e67c6487f3b078b3d888386fbe5dd5103cd29ecc96bf57cca8520fcc36c48d"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.aarch64-linux-gnu.tar.gz"
 [[pandoc]]
 arch = "x86_64"
-git-tree-sha1 = "e23a89b571575c11d3e4b35ec04bd0906a8e42f9"
+git-tree-sha1 = "bca7bd3520704605316755e81c4e7673c88910f8"
 os = "macos"
 
     [[pandoc.download]]
-    sha256 = "e428360368d31fc68fa40e0b9660d59ccb2b44ec9b18a1875075c535b7db54fe"
-    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.14.0+0/pandoc.v3.14.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "212c07603cfa0da977ffd4921c267da2b195f50bac99d525865ce81e0270ba31"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.x86_64-apple-darwin.tar.gz"
 [[pandoc]]
 arch = "x86_64"
-git-tree-sha1 = "1a0411c7d12879f6b377a27bbad5ec8e12857aff"
+git-tree-sha1 = "631ca3c5ce68a88a4333dd903a58dea515e3a448"
 libc = "glibc"
 os = "linux"
 
     [[pandoc.download]]
-    sha256 = "2705b770aff21a6f6cee095666b071df5c709c266b30fbb1a7694fcf861d8d20"
-    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.14.0+0/pandoc.v3.14.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "6be079cdd0fe656c9fa6315c3b2003ed291f1e899fe2e4d3032c832ff418c6f5"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.x86_64-linux-gnu.tar.gz"
 [[pandoc]]
 arch = "x86_64"
-git-tree-sha1 = "47acfbf9863a1435832309d615b65c5d8dc87d26"
+git-tree-sha1 = "170780e1c604c9d1a0b92397f2d4908c04713cd4"
+libc = "msvcrt"
 os = "windows"
 
     [[pandoc.download]]
-    sha256 = "f65e205ab0d77591d70934e864541cc24f417ca946ef17d8cc0e7f312ecd4711"
-    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.14.0+0/pandoc.v3.14.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "56bc23835f5602f2a41a2b9be7a0b2a429ee6a03673f6657a2ffc2d056b00d7d"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.x86_64-w64-mingw32.tar.gz"
+
+[[pandoc-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "999d90e72703c7e1ada8a06a0cf4310b0d689548"
+lazy = true
+os = "macos"
+
+    [[pandoc-build_log.download]]
+    sha256 = "cc9c9f5d017c13559392674e81c01511794fa8aeb39c6a227d491acb999959aa"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.aarch64-apple-darwin.tar.gz"
+[[pandoc-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "23ffd3893ff2f8f80c90b3860bfdb62da7d2422e"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[pandoc-build_log.download]]
+    sha256 = "35002d5f75fa139263da07631b1c3c41d8f8216b0c8b97f9dada1cd530cd0671"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.aarch64-linux-gnu.tar.gz"
+[[pandoc-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "b3bf17a00abc083a65184834411e077671351414"
+lazy = true
+os = "macos"
+
+    [[pandoc-build_log.download]]
+    sha256 = "8edc2d0123e99076665e07fd700bcd6a4add6bbe4c824be4763e5350d953446d"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.x86_64-apple-darwin.tar.gz"
+[[pandoc-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "77e3f5cbe61042e47fa76c57671f04399fd4172a"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[pandoc-build_log.download]]
+    sha256 = "e0b3025b0d91deffd42087ff940e2d6d00f5ab0b38f76bfb516509b21bd37832"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.x86_64-linux-gnu.tar.gz"
+[[pandoc-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "e2bd0cac5b7e9efb1da4c96760122bb3d2cd3206"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[pandoc-build_log.download]]
+    sha256 = "28810da9f103f59885b2c08176040bf068efee2f9f61ccc8b5ce2aecd9c53534"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.x86_64-w64-mingw32.tar.gz"
+
+[[pandoc-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "0818c3ee09ef3202fc5862f97edaf3ed54b0bbfc"
+lazy = true
+os = "macos"
+
+    [[pandoc-extract_log.download]]
+    sha256 = "03d4843682b60a6860fae456cb62a77455206c5e09b7dd64f5337f798a1e5672"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.aarch64-apple-darwin.tar.gz"
+[[pandoc-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "fefc06c19dbe29ea1f674c9f0844cfa851fddf07"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[pandoc-extract_log.download]]
+    sha256 = "5a833725715a3e84a32f755af92e353a7bea5141e34cd925b191ca13ec5a2395"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.aarch64-linux-gnu.tar.gz"
+[[pandoc-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "3ad6d62d30fdb21b3e7bbee3833a7f93b43f616b"
+lazy = true
+os = "macos"
+
+    [[pandoc-extract_log.download]]
+    sha256 = "ef00c4d90c291bae5076709a62a1434f6d2d878818d6d1ce05f8cbdd06028dd3"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.x86_64-apple-darwin.tar.gz"
+[[pandoc-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "cad39a6c31276a1d631c029ec744c177ea04ed19"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[pandoc-extract_log.download]]
+    sha256 = "55e4862664b240a02acd75b8645b54c4bc2edf0063fa34bfa6a5d6fb6f16f7ac"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.x86_64-linux-gnu.tar.gz"
+[[pandoc-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "75e6ce58a130474e0e7c57aa14473e9155134da9"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[pandoc-extract_log.download]]
+    sha256 = "17c9d1398dd72404a18e439d8031eaf2ed428d6e3151c8ee208db282a4603f11"
+    url = "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.x86_64-w64-mingw32.tar.gz"
